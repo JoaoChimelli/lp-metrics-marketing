@@ -1,0 +1,698 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consultoria de Performance e Mídia Paga | Metrics Marketing</title>
+<meta name="description" content="Consultoria de performance para empresas que querem transformar mídia paga em oportunidades. Google Ads, Meta Ads, dados e estratégia comercial.">
+<link rel="canonical" href="https://metricsmkt.com.br/">
+<meta name="theme-color" content="#0B0920">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Metrics Marketing">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Metrics Marketing | Performance além dos anúncios">
+<meta property="og:description" content="Mídia paga, dados e estratégia comercial para gerar oportunidades reais.">
+<meta property="og:url" content="https://metricsmkt.com.br/">
+<meta property="og:image" content="https://metricsmkt.com.br/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icone.png?v=2" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=2">
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/hero-poster-1280.webp" as="image" fetchpriority="high">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://metricsmkt.com.br/#org","name":"Metrics Marketing","url":"https://metricsmkt.com.br/","logo":"https://metricsmkt.com.br/img/logo.png","foundingDate":"2020","sameAs":["https://www.instagram.com/metrics.mkt/"]},
+{"@type":"ProfessionalService","name":"Metrics Marketing","url":"https://metricsmkt.com.br/","telephone":"+55-19-99673-9367","parentOrganization":{"@id":"https://metricsmkt.com.br/#org"},
+ "description":"Consultoria de performance especializada em mídia paga, dados e geração de oportunidades comerciais.","areaServed":"BR",
+ "knowsAbout":["Google Ads","Meta Ads","Gestão de tráfego pago","Dashboards de marketing","Geração de leads"]}]}
+</script>
+<style>
+@font-face{font-family:Inter;font-weight:400 800;font-display:swap;src:url(fonts/inter-latin.woff2) format("woff2")}
+:root{
+  --bg-950:#0B0920;--bg-900:#100C2C;--bg-850:#17123D;--ink:#14112B;--muted:#5B5873;--soft:#F5F4FB;--line:rgba(20,17,43,.1);--line-d:rgba(255,255,255,.14);
+  --roxo:#A030F0;--roxo-txt:#7A1FD0;--roxo-claro:#C99BFF;--azul:#0377ED;--laranja:#F88654;--magenta:#B5328E;
+  --grad:linear-gradient(100deg,#A030F0 0%,#5B43F0 45%,#0377ED 70%,#F88654 100%);
+  --grad-btn:linear-gradient(100deg,#8B22E0,#2848D8)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:400 16px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:#fff;padding-top:36px;overflow-x:hidden}
+img,video{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-weight:700;letter-spacing:-.035em;line-height:1.05}
+.wrap{width:min(1280px,100% - 32px);margin-inline:auto}
+.grad-txt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--roxo-txt)}
+.kicker::before{content:"";width:22px;height:2px;background:var(--grad)}
+.dark .kicker{color:var(--roxo-claro)}
+.link-arrow{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:16px}
+.link-arrow::after{content:"→";transition:transform .25s}
+.link-arrow:hover::after{transform:translateX(4px)}
+.btn{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:999px;font:600 16px Inter,sans-serif;border:0;cursor:pointer;transition:transform .2s,box-shadow .25s,background .2s,color .2s}
+.btn::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.3) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s}
+.btn:hover::after{transform:translateX(120%)}
+.btn--grad{background:var(--grad-btn);color:#fff;box-shadow:0 14px 30px -14px rgba(139,34,224,.8)}
+.btn--grad:hover{transform:translateY(-2px);box-shadow:0 18px 36px -14px rgba(3,119,237,.8)}
+.btn--ghost{border:1px solid rgba(255,255,255,.4);color:#fff}
+.btn--ghost:hover{background:#fff;color:var(--bg-950)}
+.btn svg{width:20px;height:20px;fill:currentColor}
+
+/* Faixa da amostra */
+.sample{position:fixed;inset:0 0 auto;z-index:80;height:36px;display:flex;align-items:center;justify-content:center;padding:0 12px;background:#05040F;color:#D8D4F0;font-size:12px;text-align:center;line-height:1.25}
+.sample a{color:var(--roxo-claro);font-weight:600;text-decoration:underline}
+.progress{position:fixed;top:36px;left:0;right:0;height:3px;z-index:70;background:var(--grad);transform-origin:0 50%;transform:scaleX(var(--p,0))}
+
+/* Menu */
+.header{position:fixed;top:36px;left:0;right:0;z-index:60;color:#fff;transition:background .3s,box-shadow .3s}
+.header.is-solid{background:rgba(11,9,32,.88);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line-d)}
+.header .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;width:min(1360px,100% - 32px)}
+.header .logo img{height:34px;width:auto}
+.header nav{display:none;gap:34px;font-size:14px;font-weight:500}
+.header nav a{opacity:.85;position:relative}
+.header nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--grad);transform:scaleX(0);transition:transform .3s}
+.header nav a:hover{opacity:1}
+.header nav a:hover::after{transform:scaleX(1)}
+.header .btn{min-height:42px;padding:0 18px;font-size:14px}
+
+/* Bloco 1: Hero com vídeo */
+.hero{position:relative;min-height:calc(88svh - 36px);display:flex;flex-direction:column;justify-content:flex-end;color:#fff;background:var(--bg-950);overflow:hidden}
+.hero__media,.hero__media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero__media::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(90deg,rgba(11,9,32,.92) 0%,rgba(11,9,32,.7) 40%,rgba(11,9,32,.25) 75%,rgba(11,9,32,.35) 100%),
+  linear-gradient(180deg,rgba(11,9,32,.55) 0%,transparent 25%,transparent 60%,rgba(11,9,32,.9) 100%)}
+.hero .wrap{position:relative;z-index:2;padding:140px 0 54px}
+.badge{position:relative;display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 16px;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;background:rgba(11,9,32,.4);backdrop-filter:blur(8px)}
+.badge::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--laranja);flex-shrink:0;animation:blink 1.4s ease-in-out infinite}
+.badge::after{content:"";position:absolute;left:16px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:var(--laranja);animation:ping 1.4s cubic-bezier(0,0,.2,1) infinite}
+.hero h1{font-size:clamp(44px,7.6vw,104px);letter-spacing:-.05em;line-height:.98;margin:24px 0 24px;max-width:900px}
+.hero p{font-size:clamp(16px,1.6vw,19px);line-height:1.55;color:#DAD6EE;max-width:560px}
+.hero__cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.ticker{position:relative;z-index:2;border-top:1px solid var(--line-d);background:rgba(11,9,32,.55);backdrop-filter:blur(8px);overflow:hidden;padding:18px 0}
+.ticker ul{list-style:none;display:flex;width:max-content;animation:marquee 36s linear infinite}
+.ticker li{display:flex;align-items:center;gap:34px;padding-right:34px;font-size:clamp(16px,1.6vw,20px);font-weight:600;white-space:nowrap}
+.ticker li::after{content:"✦";font-size:14px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* Bloco 2: Sobre */
+.about{padding:110px 0}
+.about .wrap{display:grid;gap:50px;align-items:center}
+.about h2{font-size:clamp(40px,5.6vw,76px);margin:18px 0 24px}
+.about p{color:var(--muted);font-size:17px;margin-bottom:14px;max-width:560px}
+.about p strong{color:var(--ink);font-weight:600}
+.about .link-arrow{margin-top:14px;color:var(--roxo-txt)}
+.chain{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 8px}
+.chain li{position:relative;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600;background:#fff;transition:color .3s,border-color .3s,background .3s}
+.chain.is-live li{animation:chain 5s ease-in-out infinite;animation-delay:calc(var(--i) * 1s)}
+@keyframes chain{0%,22%,100%{border-color:var(--line);color:var(--ink);background:#fff}8%,14%{border-color:transparent;color:#fff;background:var(--grad-btn)}}
+.about__photo{position:relative;border-radius:28px;overflow:hidden;background:var(--soft)}
+.about__photo img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%}
+.about__photo::before{content:"";position:absolute;inset:auto -30% -40% -30%;height:70%;background:radial-gradient(closest-side,rgba(160,48,240,.35),transparent);z-index:1;pointer-events:none}
+.about__tag{position:absolute;left:18px;bottom:18px;z-index:2;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-radius:16px;padding:12px 16px;font-size:14px;color:var(--muted);box-shadow:0 14px 30px -18px rgba(20,17,43,.6)}
+.about__tag b{display:block;color:var(--ink);font-size:16px}
+
+/* Bloco 3: O que entregamos */
+.dark{background:var(--bg-950);color:#fff}
+.services{padding:110px 0;position:relative;overflow:hidden}
+.services::before{content:"";position:absolute;width:700px;height:700px;right:-250px;top:-250px;background:radial-gradient(closest-side,rgba(3,119,237,.22),transparent);pointer-events:none}
+.services h2{font-size:clamp(36px,5vw,68px);margin:18px 0 54px;max-width:900px}
+.cards{display:grid;gap:18px}
+.card{position:relative;background:var(--bg-850);border:1px solid var(--line-d);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .3s}
+.card:hover{transform:translateY(-6px);border-color:rgba(201,155,255,.45)}
+.card__img{overflow:hidden;aspect-ratio:3/2}
+.card__img img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.card:hover .card__img img{transform:scale(1.06)}
+.card__body{padding:26px 24px 28px;display:flex;flex-direction:column;gap:12px;flex:1;background-image:radial-gradient(300px circle at var(--mx,-300px) var(--my,-300px),rgba(160,48,240,.18),transparent 70%)}
+.card small{font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--laranja)}
+.card h3{font-size:clamp(24px,2.2vw,30px)}
+.card p{color:#BDB8D6;font-size:15px;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.tags span{border:1px solid var(--line-d);border-radius:999px;padding:4px 12px;font-size:12px;font-weight:600;color:#E3DFF5}
+
+/* Bloco 4: Metodologia */
+.method{padding:110px 0}
+.method .wrap{display:grid;gap:44px}
+.method h2{font-size:clamp(40px,5.4vw,76px);margin:18px 0 22px}
+.method__lead{color:var(--muted);max-width:420px;margin-bottom:26px}
+.method .link-arrow{color:var(--roxo-txt)}
+.steps{list-style:none;position:relative;border-top:1px solid var(--line)}
+.steps li{display:grid;grid-template-columns:auto 1fr;gap:4px 20px;padding:28px 0 30px;border-bottom:1px solid var(--line);transition:opacity .4s}
+.steps .steps__line{position:absolute;left:19px;top:48px;bottom:48px;width:2px;padding:0;border:0;background:var(--line);display:block}
+.steps__line span{position:absolute;inset:0;background:var(--grad);transform-origin:50% 0;transform:scaleY(var(--sp,0))}
+.steps i{grid-row:span 2;position:relative;z-index:1;width:40px;height:40px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:13px;font-weight:700;background:#fff;transition:background .4s,color .4s,border-color .4s,box-shadow .4s,transform .4s}
+.steps h3{font-size:clamp(22px,2vw,28px);transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.steps p{font-size:15px;color:var(--muted);max-width:520px;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.steps.is-tracking li:not(.steps__line){opacity:.4}
+.steps.is-tracking li.is-active,.steps li:hover{opacity:1!important}
+.steps li.is-active i,.steps li:hover i{background:var(--grad-btn);color:#fff;border-color:transparent;box-shadow:0 0 0 6px rgba(160,48,240,.14);transform:scale(1.08)}
+.steps li.is-active h3,.steps li.is-active p,.steps li:hover h3,.steps li:hover p{transform:translateX(8px)}
+
+/* Bloco 5: Números */
+.numbers{position:relative;padding:90px 0;overflow:hidden}
+.numbers::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 120% at 0% 100%,rgba(160,48,240,.3),transparent 60%),radial-gradient(50% 100% at 100% 0%,rgba(248,134,84,.22),transparent 60%);pointer-events:none}
+.numbers ul{position:relative;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:44px 24px}
+.numbers b{display:block;font-size:clamp(48px,6vw,92px);font-weight:700;letter-spacing:-.05em;line-height:1;padding-bottom:18px;border-bottom:1px solid var(--line-d);margin-bottom:14px;white-space:nowrap}
+.numbers span{font-size:16px;color:#CFCAE6}
+
+/* Bloco 6: Logos */
+.trust{padding:90px 0 40px;overflow:hidden}
+.trust p{text-align:center;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:34px}
+.logos{-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.logos ul{list-style:none;display:flex;align-items:center;width:max-content;animation:marquee 40s linear infinite}
+.logos:hover ul{animation-play-state:paused}
+.logos li{padding:0 44px}
+.logos img{height:56px;width:auto;filter:grayscale(1) contrast(.9);opacity:.6;transition:filter .3s,opacity .3s}
+.logos li:hover img{filter:none;opacity:1}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* Bloco 7: Cases */
+.cases{padding:70px 0 110px}
+.cases__head{display:grid;gap:18px;margin-bottom:48px}
+.cases h2{font-size:clamp(38px,5.2vw,72px);margin-top:18px}
+.cases__head p{color:var(--muted);font-size:17px;max-width:460px}
+.cases__track{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.case{scroll-snap-align:start;border-radius:22px;overflow:hidden;background:var(--soft);display:flex;flex-direction:column;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.case:hover{transform:translateY(-6px);box-shadow:0 28px 50px -30px rgba(20,17,43,.5)}
+.case__img{aspect-ratio:1/1;overflow:hidden}
+.case__img img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.case:hover .case__img img{transform:scale(1.06)}
+.case__body{padding:22px 22px 26px}
+.case h3{font-size:20px;letter-spacing:-.01em;margin-bottom:8px}
+.case p{font-size:15px;color:var(--muted);line-height:1.5}
+
+/* Bloco 8: Depoimentos */
+.quotes{padding:110px 0;position:relative;overflow:hidden}
+.quotes::before{content:"";position:absolute;width:800px;height:800px;left:-300px;bottom:-400px;background:radial-gradient(closest-side,rgba(160,48,240,.22),transparent);pointer-events:none}
+.quotes h2{font-size:clamp(38px,5.2vw,72px);margin:18px 0 50px;max-width:800px}
+.quotes__grid{position:relative;display:grid;gap:18px}
+.quote{background:var(--bg-850);border:1px solid var(--line-d);border-radius:24px;padding:32px 28px;display:flex;flex-direction:column;gap:22px;background-image:radial-gradient(320px circle at var(--mx,-300px) var(--my,-300px),rgba(160,48,240,.18),transparent 70%)}
+.quote__mark{font-size:64px;line-height:.6;font-weight:800;height:28px}
+.quote p{font-size:17px;line-height:1.55;color:#E6E2F7;flex:1}
+.quote footer{display:flex;align-items:center;gap:14px;padding-top:18px;border-top:1px solid var(--line-d)}
+.quote footer span{width:44px;height:44px;border-radius:50%;background:var(--grad-btn);display:grid;place-items:center;font-weight:700}
+.quote footer b{display:block}
+.quote footer small{color:#BDB8D6;font-size:14px}
+
+/* Bloco 9: Dúvidas */
+.faq{padding:110px 0}
+.faq .wrap{display:grid;gap:40px}
+.faq h2{font-size:clamp(40px,5.4vw,76px);margin:18px 0 18px}
+.faq__intro p{color:var(--muted);max-width:360px;margin-bottom:24px}
+.faq details{border-bottom:1px solid var(--line);padding:24px 0}
+.faq details:first-child{border-top:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;font-weight:600;font-size:clamp(17px,1.5vw,20px)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex-shrink:0;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:20px;font-weight:400;transition:transform .3s,background .3s,color .3s}
+.faq details[open] summary::after{transform:rotate(45deg);background:var(--grad-btn);color:#fff;border-color:transparent}
+.faq details p{color:var(--muted);margin-top:14px;font-size:16px;max-width:680px}
+
+/* Bloco 10: Contato */
+.contact{position:relative;padding:110px 0 100px;overflow:hidden}
+.contact__bg{position:absolute;inset:0}
+.contact__bg img{width:100%;height:100%;object-fit:cover;opacity:.35}
+.contact__bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,9,32,.9),rgba(11,9,32,.75) 50%,rgba(11,9,32,.95))}
+.contact .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr);gap:50px}
+.contact h2{font-size:clamp(36px,4.8vw,66px);margin:18px 0 22px}
+.contact__intro p{color:#D0CBE6;font-size:17px;max-width:520px}
+.contact__alt{display:flex;flex-direction:column;gap:12px;margin-top:32px;font-size:16px;color:#D0CBE6}
+.contact__alt a:hover{color:#fff}
+.form{display:grid;grid-template-columns:minmax(0,1fr);gap:4px 24px;min-width:0;background:rgba(23,18,61,.75);backdrop-filter:blur(10px);border:1px solid var(--line-d);border-radius:26px;padding:32px 26px}
+.form h3{font-size:clamp(24px,2.2vw,30px)}
+.form__lead{color:#BDB8D6;font-size:15px;margin:8px 0 6px}
+.field{display:grid;min-width:0}
+.field label{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#C9C4E2;margin-top:16px}
+.field input,.field select,.field textarea{width:100%;min-width:0;background:none;border:0;border-bottom:1px solid rgba(255,255,255,.28);color:#fff;font:inherit;font-size:17px;padding:10px 0 12px;outline:none;border-radius:0;resize:none;transition:border-color .2s}
+.field select{appearance:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23fff' stroke-width='1.5'/%3E%3C/svg%3E") right 4px center no-repeat}
+.field select option{color:#000}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--roxo-claro)}
+.field input::placeholder,.field textarea::placeholder{color:#8E89AA}
+.hp{position:absolute;left:-9999px}
+.form .btn{margin-top:28px;width:100%}
+.form__ok{display:none;margin-top:16px;padding:14px 16px;border-radius:12px;background:rgba(160,48,240,.18);border-left:3px solid var(--roxo);font-size:15px}
+.form.is-sent .form__ok{display:block}
+
+/* Rodapé */
+.footer{padding:70px 0 40px}
+.footer .wrap{display:grid;gap:36px}
+.footer__brand img{height:40px;width:auto}
+.footer__brand p{color:var(--muted);font-size:15px;max-width:340px;margin-top:16px}
+.footer__brand strong{display:block;margin-top:18px;font-size:18px}
+.footer h3{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px;color:var(--roxo-txt)}
+.ico{display:inline-flex;align-items:center;gap:10px}
+.ico::before{content:"";flex-shrink:0;width:18px;height:18px;background:var(--roxo);-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
+.contact__alt .ico::before{width:20px;height:20px;background:var(--roxo-claro)}
+.ico--wa{--i:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2024%2024'%3E%3Cpath%20fill-rule%3D'evenodd'%20d%3D'M12%202a10%2010%200%200%200-8.6%2015.1L2%2022l5-1.3A10%2010%200%201%200%2012%202zm0%2018.2a8.2%208.2%200%200%201-4.2-1.2l-.3-.2-3%20.8.8-2.9-.2-.3A8.2%208.2%200%201%201%2012%2020.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8%201c-.1.2-.3.2-.5.1a6.7%206.7%200%200%201-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2%200-.3%200-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1%201%200%200%200-.7.3%203%203%200%200%200-.9%202.2%205.2%205.2%200%200%200%201.1%202.8%2011.9%2011.9%200%200%200%204.6%204c1.7.7%202.3.8%203.2.7.5-.1%201.5-.6%201.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z'%2F%3E%3C%2Fsvg%3E")}
+.ico--mail{--i:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2024%2024'%3E%3Cpath%20fill-rule%3D'evenodd'%20d%3D'M4%204h16a2%202%200%200%201%202%202v12a2%202%200%200%201-2%202H4a2%202%200%200%201-2-2V6a2%202%200%200%201%202-2zm0%202v.5l8%205%208-5V6zm16%202.8-7.5%204.7a1%201%200%200%201-1%200L4%208.8V18h16z'%2F%3E%3C%2Fsvg%3E")}
+.ico--ig{--i:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2024%2024'%3E%3Cpath%20fill-rule%3D'evenodd'%20d%3D'M7%202h10a5%205%200%200%201%205%205v10a5%205%200%200%201-5%205H7a5%205%200%200%201-5-5V7a5%205%200%200%201%205-5zm0%202a3%203%200%200%200-3%203v10a3%203%200%200%200%203%203h10a3%203%200%200%200%203-3V7a3%203%200%200%200-3-3zm5%203.5a4.5%204.5%200%201%201%200%209%204.5%204.5%200%200%201%200-9zm0%202a2.5%202.5%200%201%200%200%205%202.5%202.5%200%200%200%200-5zM17.3%205.4a1.2%201.2%200%201%201%200%202.4%201.2%201.2%200%200%201%200-2.4z'%2F%3E%3C%2Fsvg%3E")}
+.footer ul{list-style:none;display:grid;gap:8px;font-size:15px}
+.footer ul a:hover{color:var(--roxo-txt)}
+.footer__legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:22px}
+
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:50;width:58px;height:58px;border-radius:50%;background:#15803D;display:grid;place-items:center;box-shadow:0 12px 26px -8px rgba(0,0,0,.45);transition:transform .2s}
+.wa-float::before{content:"";position:absolute;inset:0;border-radius:50%;border:1.5px solid rgba(21,128,61,.55);animation:pulse 2.6s cubic-bezier(0,0,.2,1) infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.8}70%,100%{transform:scale(1.4);opacity:0}}
+.wa-float:hover{transform:scale(1.06)}
+.wa-float svg{width:28px;height:28px;fill:#fff}
+
+/* Rolagem suave (Lenis) */
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+
+/* Movimento */
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes ping{0%{transform:scale(1);opacity:.7}100%{transform:scale(2.8);opacity:0}}
+@keyframes up{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes curtain{from{clip-path:inset(0 0 100% 0);transform:translateY(40px)}to{clip-path:inset(0 0 -12% 0);transform:none}}
+.hero .badge{animation:up .9s .15s cubic-bezier(.2,.7,.2,1) both}
+.hero h1{animation:up 1s .3s cubic-bezier(.2,.7,.2,1) both}
+.hero p{animation:up 1s .5s cubic-bezier(.2,.7,.2,1) both}
+.hero__cta{animation:up 1s .65s cubic-bezier(.2,.7,.2,1) both}
+.ticker{animation:up 1s .85s cubic-bezier(.2,.7,.2,1) both}
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .reveal.is-visible{opacity:1;transform:none}
+.js h2.reveal{transform:none;transition:none}
+.js h2.reveal.is-visible{animation:curtain 1s cubic-bezier(.2,.7,.2,1) var(--d,0s) both}
+[data-parallax] img{translate:0 var(--py,0);scale:1.12}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .reveal,.js h2.reveal{opacity:1;transform:none}.steps.is-tracking li:not(.steps__line){opacity:1}}
+
+@media (min-width:720px){
+  .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .numbers ul{grid-template-columns:repeat(4,1fr)}
+  .cases__track{grid-auto-columns:42%}
+  .quotes__grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .form{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .field--full,.form h3,.form__lead{grid-column:1/-1}
+  .footer .wrap{grid-template-columns:1.6fr 1fr 1.2fr}
+  .footer__legal{grid-column:1/-1}
+}
+@media (min-width:1000px){
+  body{font-size:17px}
+  .header nav{display:flex}
+  .about .wrap{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:80px}
+  .method .wrap{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:80px;align-items:start}
+  .method__intro,.faq__intro{position:sticky;top:130px}
+  .cases__head{grid-template-columns:1.4fr 1fr;align-items:end}
+  .cases__track{grid-auto-flow:row;grid-template-columns:repeat(5,minmax(0,1fr));overflow:visible}
+  .faq .wrap{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:80px;align-items:start}
+  .contact .wrap{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:70px;align-items:start}
+  .form{padding:40px 36px}
+}
+</style>
+</head>
+<body>
+
+<div class="sample" role="note"><span>Amostra criada pela <a href="https://chimelli.com.br/">Chimelli</a> para a Metrics Marketing · versão para aprovação</span></div>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="header" id="header">
+  <div class="wrap">
+    <a class="logo" href="#topo" aria-label="Metrics Marketing, início"><img src="img/logo-branco.png" width="722" height="176" alt="Metrics Marketing"></a>
+    <nav aria-label="Principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#metodologia">Metodologia</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn--grad" href="#contato" data-conv="cta-menu">Diagnóstico</a>
+  </div>
+</header>
+
+<main id="topo">
+  <!-- Bloco 1: Hero com vídeo -->
+  <section class="hero">
+    <div class="hero__media">
+      <video id="hero-video" muted loop playsinline preload="none" poster="img/hero-poster-1280.webp" aria-hidden="true" data-webm="video/hero.webm" data-mp4="video/hero.mp4"></video>
+    </div>
+    <div class="wrap">
+      <span class="badge">Consultoria de performance</span>
+      <h1>Performance <span class="grad-txt">além dos anúncios.</span></h1>
+      <p>A Metrics conecta mídia paga, dados e estratégia para ajudar empresas que dependem de leads e vendas consultivas a investir melhor, gerar oportunidades e decidir com mais clareza.</p>
+      <div class="hero__cta">
+        <a class="btn btn--grad" href="#contato" data-conv="cta-hero">Solicite diagnóstico inicial</a>
+      </div>
+    </div>
+    <div class="ticker" aria-label="O que a Metrics faz">
+      <ul>
+        <li>Dados &amp; Inteligência</li><li>Geração de leads</li><li>Acompanhamento de Performance</li><li>Mídia Paga</li><li>Dashboards</li><li>Google Ads</li><li>Meta Ads</li>
+        <li aria-hidden="true">Dados &amp; Inteligência</li><li aria-hidden="true">Geração de leads</li><li aria-hidden="true">Acompanhamento de Performance</li><li aria-hidden="true">Mídia Paga</li><li aria-hidden="true">Dashboards</li><li aria-hidden="true">Google Ads</li><li aria-hidden="true">Meta Ads</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Bloco 2: Sobre a Metrics -->
+  <section class="about" id="sobre">
+    <div class="wrap">
+      <div>
+        <span class="kicker reveal">Sobre a Metrics</span>
+        <h2 class="reveal">Campanhas não trabalham sozinhas.</h2>
+        <p class="reveal"><strong>O resultado depende da conexão entre estratégia, mídia, página, mensuração e comercial.</strong></p>
+        <ol class="chain reveal" id="chain" aria-label="A jornada da performance">
+          <li style="--i:0">Estratégia</li><li style="--i:1">Mídia</li><li style="--i:2">Página</li><li style="--i:3">Mensuração</li><li style="--i:4">Comercial</li>
+        </ol>
+        <p class="reveal">Quando esses pontos não avançam na mesma direção, a empresa pode investir, gerar acessos e receber contatos sem transformar esse movimento em oportunidades reais.</p>
+        <p class="reveal">A missão da Metrics é analisar essa jornada, organizar os dados e identificar onde o investimento pode performar melhor.</p>
+        <a class="link-arrow reveal" href="#metodologia">Conheça nosso método</a>
+      </div>
+      <figure class="about__photo reveal">
+        <img src="img/socios-560.webp" srcset="img/socios-560.webp 560w, img/socios-900.webp 900w" sizes="(min-width: 1000px) 38vw, 100vw" width="900" height="1200" alt="Os dois sócios da Metrics Marketing" loading="lazy">
+        <figcaption class="about__tag"><b>Desde 2020</b>construindo estratégias de performance</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Bloco 3: O que entregamos -->
+  <section class="services dark" id="servicos">
+    <div class="wrap">
+      <span class="kicker">O que entregamos</span>
+      <h2 class="reveal">Uma operação de performance clara, organizada e mensurável.</h2>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card__img"><img src="img/entrega-midia-640.webp" srcset="img/entrega-midia-640.webp 640w, img/entrega-midia-960.webp 960w" sizes="(min-width: 720px) 33vw, 100vw" width="960" height="640" alt="Notebook mostrando um anúncio no Google" loading="lazy"></div>
+          <div class="card__body"><small>01</small><h3>Mídia paga</h3><p>Planejamento e gestão de campanhas orientadas ao objetivo comercial, com distribuição de verba, testes e otimização contínua.</p>
+            <div class="tags"><span>Google Ads</span><span>Meta Ads</span><span>Planejamento</span><span>Distribuição de verba</span><span>Otimização</span></div></div>
+        </article>
+        <article class="card reveal">
+          <div class="card__img"><img src="img/entrega-dados-640.webp" srcset="img/entrega-dados-640.webp 640w, img/entrega-dados-960.webp 960w" sizes="(min-width: 720px) 33vw, 100vw" width="960" height="640" alt="Tablet com um dashboard de resultados" loading="lazy"></div>
+          <div class="card__body"><small>02</small><h3>Dados e inteligência</h3><p>Dashboard, relatórios executivos e análise de conversões para entender a qualidade dos leads e transformar números em recomendações estratégicas.</p>
+            <div class="tags"><span>Dashboards</span><span>Relatórios executivos</span><span>Análise de conversões</span><span>Qualidade de leads</span></div></div>
+        </article>
+        <article class="card reveal">
+          <div class="card__img"><img src="img/entrega-estrutura-640.webp" srcset="img/entrega-estrutura-640.webp 640w, img/entrega-estrutura-960.webp 960w" sizes="(min-width: 720px) 33vw, 100vw" width="960" height="640" alt="Sites e landing pages em diferentes telas" loading="lazy"></div>
+          <div class="card__body"><small>03</small><h3>Estrutura de conversão</h3><p>Landing pages, sites e formulários integrados à mensuração de pixels, eventos e análise da jornada digital como parte da performance.</p>
+            <div class="tags"><span>Landing pages</span><span>Sites</span><span>Formulários</span><span>Pixels e eventos</span><span>Jornada digital</span></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bloco 4: Metodologia -->
+  <section class="method" id="metodologia">
+    <div class="wrap">
+      <div class="method__intro">
+        <span class="kicker reveal">Metodologia</span>
+        <h2 class="reveal">Método para executar. Rotina para acompanhar.</h2>
+        <p class="method__lead reveal">Cinco etapas que dão organização e previsibilidade à relação, do primeiro diagnóstico à evolução da performance.</p>
+        <a class="link-arrow reveal" href="#contato" data-conv="cta-metodo">Solicitar diagnóstico inicial</a>
+      </div>
+      <ol class="steps" id="steps">
+        <li class="steps__line" aria-hidden="true"><span></span></li>
+        <li class="reveal"><i>01</i><h3>Diagnóstico</h3><p>Entendimento do negócio, público, objetivos, histórico e jornada comercial.</p></li>
+        <li class="reveal"><i>02</i><h3>Planejamento</h3><p>Definição de canais, orçamento, metas, indicadores e prioridades.</p></li>
+        <li class="reveal"><i>03</i><h3>Implementação</h3><p>Criação ou reorganização de campanhas, anúncios, mensuração e ativos.</p></li>
+        <li class="reveal"><i>04</i><h3>Otimização</h3><p>Acompanhamento dos dados e ajustes contínuos para melhorar o desempenho.</p></li>
+        <li class="reveal"><i>05</i><h3>Inteligência</h3><p>Análise das oportunidades, gargalos e próximos passos para evolução da performance.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Bloco 5: Números -->
+  <section class="numbers dark" aria-label="Números da Metrics">
+    <div class="wrap">
+      <ul>
+        <li class="reveal"><b class="grad-txt" data-count="25" data-prefix="+">+25</b><span>clientes atendidos</span></li>
+        <li class="reveal"><b class="grad-txt" data-count="15" data-prefix="+">+15</b><span>sites desenvolvidos</span></li>
+        <li class="reveal"><b class="grad-txt" data-count="13" data-prefix="+" data-suffix=" mi">+13 mi</b><span>de pessoas impactadas</span></li>
+        <li class="reveal"><b class="grad-txt" data-count="15" data-prefix="+" data-suffix=" mi">+15 mi</b><span>de acessos em site</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Bloco 6: Empresas que confiam -->
+  <section class="trust" aria-label="Empresas que confiam na Metrics">
+    <p>Empresas que confiam na Metrics</p>
+    <div class="logos">
+      <ul id="logos">
+        <li><img src="img/logos/utg.webp" width="203" height="112" alt="UTG Engenharia" loading="lazy"></li>
+        <li><img src="img/logos/berg-steel.webp" width="229" height="112" alt="Berg Steel" loading="lazy"></li>
+        <li><img src="img/logos/protect-corr.webp" width="521" height="112" alt="Protect Corr" loading="lazy"></li>
+        <li><img src="img/logos/madala.webp" width="111" height="112" alt="Madala" loading="lazy"></li>
+        <li><img src="img/logos/esponflora.webp" width="194" height="112" alt="Esponflora" loading="lazy"></li>
+        <li><img src="img/logos/espacolaser.webp" width="414" height="112" alt="Espaçolaser" loading="lazy"></li>
+        <li><img src="img/logos/sundara.webp" width="95" height="112" alt="Sundara Garden Spa" loading="lazy"></li>
+        <li><img src="img/logos/mestre-da-obra.webp" width="89" height="112" alt="Mestre da Obra" loading="lazy"></li>
+        <li><img src="img/logos/saude-livre.webp" width="304" height="112" alt="Saúde Livre" loading="lazy"></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Bloco 7: Experiência em diferentes mercados -->
+  <section class="cases" id="projetos">
+    <div class="wrap">
+      <div class="cases__head">
+        <div>
+          <span class="kicker reveal">Projetos</span>
+          <h2 class="reveal">Experiência em diferentes mercados.</h2>
+        </div>
+        <p class="reveal">Estratégias construídas sob medida para o objetivo comercial de cada cliente.</p>
+      </div>
+      <div class="cases__track">
+        <article class="case reveal"><div class="case__img"><img src="img/clientes/protect-corr.webp" width="600" height="600" alt="Protect Corr" loading="lazy"></div><div class="case__body"><h3>Protect Corr</h3><p>Estratégias de mídia paga para geração de oportunidades no mercado industrial e soluções anticorrosivas.</p></div></article>
+        <article class="case reveal"><div class="case__img"><img src="img/clientes/madala.webp" width="600" height="600" alt="Madala" loading="lazy"></div><div class="case__body"><h3>Madala</h3><p>Campanhas para imóveis de alto padrão, com análise de público, segmentação e qualidade dos leads.</p></div></article>
+        <article class="case reveal"><div class="case__img"><img src="img/clientes/esponflora.webp" width="600" height="600" alt="Esponflora" loading="lazy"></div><div class="case__body"><h3>Esponflora</h3><p>Campanhas de performance para geração de demanda, fortalecimento de produtos e captação comercial.</p></div></article>
+        <article class="case reveal"><div class="case__img"><img src="img/clientes/berg-steel.webp" width="600" height="600" alt="Berg Steel" loading="lazy"></div><div class="case__body"><h3>Berg Steel</h3><p>Campanhas de performance para geração de oportunidades no mercado industrial de movimentação de cargas pesadas.</p></div></article>
+        <article class="case reveal"><div class="case__img"><img src="img/clientes/utg.webp" width="600" height="600" alt="UTG Engenharia" loading="lazy"></div><div class="case__body"><h3>UTG</h3><p>Campanhas para imóveis de médio padrão, com análise de público, segmentação e qualidade dos leads.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bloco 8: Depoimentos -->
+  <section class="quotes dark">
+    <div class="wrap">
+      <span class="kicker">Quem confia na Metrics</span>
+      <h2 class="reveal">Resultados que geram relação.</h2>
+      <div class="quotes__grid">
+        <blockquote class="quote reveal"><span class="quote__mark grad-txt" aria-hidden="true">“</span><p>A Metrics nos ajudou a estruturar uma presença digital muito mais profissional. Além das campanhas, tivemos apoio na construção do site e na evolução da identidade da marca, o que trouxe mais clareza para a nossa comunicação. Foi um trabalho próximo, cuidadoso e com visão estratégica.</p><footer><span aria-hidden="true">E</span><div><b>Erica</b><small>Sundara Garden Spa</small></div></footer></blockquote>
+        <blockquote class="quote reveal"><span class="quote__mark grad-txt" aria-hidden="true">“</span><p>A Metrics sempre teve um olhar muito atento para as campanhas e para os objetivos comerciais. O acompanhamento próximo, a clareza nas informações e o cuidado com os resultados fizeram muita diferença na nossa rotina. É uma parceria que transmite confiança e comprometimento.</p><footer><span aria-hidden="true">J</span><div><b>Juliana</b><small>Espaçolaser</small></div></footer></blockquote>
+        <blockquote class="quote reveal"><span class="quote__mark grad-txt" aria-hidden="true">“</span><p>A parceria com a Metrics tem sido extremamente positiva para a nossa organização. Sempre encontramos profissionalismo, dedicação e resultados concretos. O trabalho da equipe superou nossas expectativas e contribuiu diretamente para o fortalecimento da nossa presença digital. Recomendamos a Metrics de olhos fechados.</p><footer><span aria-hidden="true">J</span><div><b>José Carlos</b><small>Protect Corr</small></div></footer></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bloco 9: Perguntas frequentes -->
+  <section class="faq" id="duvidas">
+    <div class="wrap">
+      <div class="faq__intro">
+        <span class="kicker reveal">Perguntas frequentes</span>
+        <h2 class="reveal">Tire suas dúvidas.</h2>
+        <p class="reveal">Se a sua dúvida não estiver aqui, fale direto com a equipe.</p>
+        <a class="link-arrow reveal" href="https://wa.me/5519996739367" data-conv="whatsapp-faq" style="color:var(--roxo-txt)">Perguntar pelo WhatsApp</a>
+      </div>
+      <div>
+        <details><summary>Como funciona o diagnóstico inicial?</summary><p>O diagnóstico é uma conversa para entender o cenário atual da empresa, os objetivos comerciais, os canais utilizados, o investimento em mídia e os principais desafios da operação.</p></details>
+        <details><summary>Em quanto tempo vejo resultados?</summary><p>Depende do histórico, investimento, mercado e estrutura comercial da empresa. Nos três primeiros meses, o foco é organizar a operação, validar dados, ajustar campanhas e identificar oportunidades de melhoria.</p></details>
+        <details><summary>Vocês atendem quais segmentos?</summary><p>A Metrics atende principalmente empresas que dependem de geração de leads, atendimento comercial, negociação e vendas consultivas, como indústrias, serviços, negócios locais, imobiliárias e empresas B2B que tenham potencial contínuo de investimento em marketing.</p></details>
+        <details><summary>Como é o acompanhamento?</summary><p>O acompanhamento pode incluir dashboard, relatório mensal, reunião de performance, plano de ação e comunicação organizada para alinhamento dos próximos passos.</p></details>
+        <details><summary>Sites e landing pages fazem parte do serviço?</summary><p>Sim, quando fazem sentido para a estratégia. Sites, landing pages e formulários entram como parte da estrutura de conversão e podem ser desenvolvidos ou otimizados conforme a necessidade do projeto.</p></details>
+        <details><summary>A Metrics garante vendas?</summary><p>Não prometemos vendas garantidas. Nosso trabalho é estruturar campanhas de marketing digital, dados e recomendações para melhorar a geração de oportunidades. O resultado final depende da oferta, do mercado, do atendimento e do processo comercial.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bloco 10: Vamos conversar -->
+  <section class="contact dark" id="contato">
+    <div class="contact__bg" data-parallax="0.1"><img src="img/hero-poster-800.webp" srcset="img/hero-poster-800.webp 800w, img/hero-poster-1280.webp 1280w" sizes="100vw" width="1280" height="720" alt="" loading="lazy"></div>
+    <div class="wrap">
+      <div class="contact__intro">
+        <span class="kicker">Vamos conversar</span>
+        <h2>Vamos encontrar onde sua performance digital pode melhorar?</h2>
+        <p>Vamos entender o cenário atual da sua empresa e identificar as principais oportunidades para melhorar seus investimentos em mídia, dados e geração de oportunidades comerciais.</p>
+        <div class="contact__alt">
+          <a class="ico ico--wa" href="https://wa.me/5519996739367" data-conv="whatsapp-contato">WhatsApp (19) 99673-9367</a>
+          <a class="ico ico--mail" href="mailto:contato@metricsmkt.com.br" data-conv="email">contato@metricsmkt.com.br</a>
+          <a class="ico ico--ig" href="https://www.instagram.com/metrics.mkt/" rel="noopener" target="_blank">Instagram @metrics.mkt</a>
+        </div>
+      </div>
+      <form class="form" id="form" novalidate>
+        <h3>Solicite seu diagnóstico inicial</h3>
+        <p class="form__lead">Conversa inicial para conhecer o negócio, os objetivos, o investimento atual e os desafios da operação.</p>
+        <div class="field"><label for="f-nome">Nome</label><input id="f-nome" name="nome" autocomplete="name" placeholder="Seu nome" required></div>
+        <div class="field"><label for="f-empresa">Empresa</label><input id="f-empresa" name="empresa" autocomplete="organization" placeholder="Nome da empresa" required></div>
+        <div class="field"><label for="f-whats">WhatsApp</label><input id="f-whats" name="whatsapp" type="tel" autocomplete="tel" placeholder="(00) 00000-0000" required></div>
+        <div class="field"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" placeholder="voce@empresa.com.br" required></div>
+        <div class="field field--full"><label for="f-obj">Serviço ou objetivo principal</label>
+          <select id="f-obj" name="objetivo" required>
+            <option value="">Selecione</option>
+            <option>Gerar mais leads</option>
+            <option>Melhorar campanhas atuais</option>
+            <option>Anunciar no Google e Meta</option>
+            <option>Criar site ou landing page</option>
+            <option>Acompanhar melhor meus dados</option>
+            <option>Preciso de um diagnóstico</option>
+          </select></div>
+        <div class="field field--full"><label for="f-msg">Mensagem curta</label><textarea id="f-msg" name="mensagem" rows="2" placeholder="Conte rapidamente o momento da empresa"></textarea></div>
+        <input class="hp" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="field--full">
+          <button class="btn btn--grad" type="submit" data-conv="formulario">Solicitar diagnóstico inicial</button>
+          <p class="form__ok" role="status">Isto é uma amostra: na versão final, o contato chega direto para a equipe da Metrics, com o evento de conversão registrado.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__brand">
+      <img src="img/logo.png" width="722" height="176" alt="Metrics Marketing" loading="lazy">
+      <strong>Performance além dos anúncios.</strong>
+      <p>Conectamos mídia paga, dados e estratégia comercial para gerar oportunidades para empresas.</p>
+    </div>
+    <div><h3>Navegação</h3><ul><li><a href="#sobre">Sobre</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#metodologia">Metodologia</a></li><li><a href="#projetos">Projetos</a></li><li><a href="#duvidas">Dúvidas</a></li><li><a href="#contato">Contato</a></li></ul></div>
+    <div><h3>Contato</h3><ul><li><a class="ico ico--wa" href="https://wa.me/5519996739367" data-conv="whatsapp-rodape">WhatsApp (19) 99673-9367</a></li><li><a class="ico ico--mail" href="mailto:contato@metricsmkt.com.br" data-conv="email-rodape">contato@metricsmkt.com.br</a></li><li><a class="ico ico--ig" href="https://www.instagram.com/metrics.mkt/" rel="noopener" target="_blank">Instagram @metrics.mkt</a></li></ul></div>
+    <div class="footer__legal"><span>© <span id="ano">2026</span> Metrics Marketing · Política de Privacidade</span><span>Site feito por <a href="https://chimelli.com.br/">Chimelli</a></span></div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5519996739367" data-conv="whatsapp-flutuante" aria-label="Falar com a Metrics pelo WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
+
+<script src="js/lenis.min.js"></script>
+<script>
+(function () {
+  document.documentElement.classList.add('js');
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var WHATS = 'https://wa.me/5519996739367?text=' + encodeURIComponent('Olá! Vim pelo site da Metrics e quero um diagnóstico inicial.');
+  document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function (a) { a.href = WHATS; a.target = '_blank'; a.rel = 'noopener'; });
+
+  // Vídeo do topo: a capa (primeiro quadro) aparece na hora; o vídeo começa a baixar na primeira
+  // interação (mouse, toque, rolagem, teclado) ou depois de 4 segundos, o que vier primeiro
+  var video = document.getElementById('hero-video');
+  var economia = navigator.connection && navigator.connection.saveData;
+  if (!reduce && !economia) {
+    var iniciou = false;
+    var iniciar = function () {
+      if (iniciou) return; iniciou = true;
+      ['pointermove', 'touchstart', 'scroll', 'keydown'].forEach(function (t) { removeEventListener(t, iniciar); });
+      [['webm', 'video/webm'], ['mp4', 'video/mp4']].forEach(function (f) {
+        var s = document.createElement('source'); s.src = video.dataset[f[0]]; s.type = f[1]; video.appendChild(s);
+      });
+      video.load();
+      var p = video.play(); if (p && p.catch) p.catch(function () {});
+    };
+    ['pointermove', 'touchstart', 'scroll', 'keydown'].forEach(function (t) { addEventListener(t, iniciar, { passive: true, once: true }); });
+    addEventListener('load', function () { setTimeout(iniciar, 4000); });
+  }
+
+  // Rolagem suave no computador
+  if (window.Lenis && !reduce && matchMedia('(pointer: fine)').matches) {
+    var lenis = new Lenis({ lerp: 0.1 });
+    (function raf(t) { lenis.raf(t); requestAnimationFrame(raf); })(performance.now());
+    document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        var alvo = a.getAttribute('href') === '#topo' ? 0 : document.querySelector(a.getAttribute('href'));
+        if (alvo === null) return;
+        e.preventDefault();
+        lenis.scrollTo(alvo, { offset: -80, duration: 1.4 });
+      });
+    });
+  }
+
+  // Menu ganha fundo ao rolar
+  var header = document.getElementById('header');
+  function onScroll() { header.classList.toggle('is-solid', scrollY > 40); }
+  onScroll();
+  addEventListener('scroll', onScroll, { passive: true });
+
+  // Eventos de conversão: na versão final, vão para o GA4 pelo Tag Manager (dataLayer)
+  window.dataLayer = window.dataLayer || [];
+  document.querySelectorAll('[data-conv]').forEach(function (el) {
+    el.addEventListener('click', function () { dataLayer.push({ event: 'conversao', origem: el.dataset.conv }); });
+  });
+
+  // Letreiros: duplica os itens para o movimento ser contínuo
+  var logos = document.getElementById('logos');
+  Array.prototype.slice.call(logos.children).forEach(function (li) { var c = li.cloneNode(true); c.setAttribute('aria-hidden', 'true'); c.querySelector('img').alt = ''; logos.appendChild(c); });
+
+  // Elementos lado a lado entram em cascata
+  document.querySelectorAll('.reveal').forEach(function (el) {
+    var irmaos = Array.prototype.filter.call(el.parentElement.children, function (s) { return s.classList.contains('reveal'); });
+    var i = irmaos.indexOf(el);
+    if (i > 0) el.style.setProperty('--d', Math.min(i, 4) * 0.08 + 's');
+  });
+
+  // Luz que segue o mouse nos cards
+  document.querySelectorAll('.card__body, .quote').forEach(function (el) {
+    var alvo = el.classList.contains('card__body') ? el.parentElement : el;
+    alvo.addEventListener('pointermove', function (e) {
+      var r = el.getBoundingClientRect();
+      el.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+      el.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    });
+  });
+
+  // Barra de progresso, parallax e etapas do método (um cálculo por quadro)
+  var progress = document.querySelector('.progress');
+  var parallax = reduce ? [] : Array.prototype.slice.call(document.querySelectorAll('[data-parallax]'));
+  var steps = document.getElementById('steps');
+  var stepItems = Array.prototype.slice.call(steps.querySelectorAll('li:not(.steps__line)'));
+  var line = steps.querySelector('.steps__line');
+  var ticking = false;
+  function frame() {
+    ticking = false;
+    var vh = innerHeight, max = document.documentElement.scrollHeight - vh;
+    progress.style.setProperty('--p', max > 0 ? scrollY / max : 0);
+    parallax.forEach(function (el) {
+      var r = el.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > vh) return;
+      el.style.setProperty('--py', ((r.top + r.height / 2 - vh / 2) * -parseFloat(el.dataset.parallax)).toFixed(1) + 'px');
+    });
+    if (!reduce) {
+      var r = steps.getBoundingClientRect(), alvo = vh * 0.55;
+      var dentro = r.top < vh * 0.8 && r.bottom > vh * 0.2;
+      steps.classList.toggle('is-tracking', dentro);
+      line.style.setProperty('--sp', Math.max(0, Math.min(1, (alvo - r.top - 48) / (r.height - 96))).toFixed(3));
+      var ativo = null;
+      stepItems.forEach(function (li) { if (li.getBoundingClientRect().top < alvo) ativo = li; });
+      if (!ativo && dentro) ativo = stepItems[0];
+      stepItems.forEach(function (li) { li.classList.toggle('is-active', li === ativo); });
+    }
+  }
+  addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }, { passive: true });
+  frame();
+
+  // Números contam até o valor final
+  function contar(b) {
+    var fim = parseFloat(b.dataset.count), t0 = null;
+    function passo(t) {
+      if (!t0) t0 = t;
+      var p = Math.min((t - t0) / 1200, 1);
+      b.textContent = (b.dataset.prefix || '') + Math.round(fim * (1 - Math.pow(1 - p, 3))) + (b.dataset.suffix || '');
+      if (p < 1) requestAnimationFrame(passo);
+    }
+    requestAnimationFrame(passo);
+  }
+
+  // Elementos aparecem ao entrar na tela
+  var itens = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        e.target.classList.add('is-visible');
+        var b = e.target.querySelector('[data-count]');
+        if (b) contar(b);
+        io.unobserve(e.target);
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+    itens.forEach(function (el) { io.observe(el); });
+    // A cadeia da jornada acende em sequência quando aparece
+    var chain = document.getElementById('chain');
+    new IntersectionObserver(function (en) { chain.classList.toggle('is-live', en[0].isIntersecting); }, { threshold: 0.5 }).observe(chain);
+  } else {
+    itens.forEach(function (el) { el.classList.add('is-visible'); });
+  }
+
+  // Formulário de exemplo, com campo isca contra robôs
+  var form = document.getElementById('form');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (form.site.value) return;
+    if (!form.reportValidity()) return;
+    form.classList.add('is-sent');
+  });
+
+  document.getElementById('ano').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
